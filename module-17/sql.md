@@ -94,3 +94,4 @@ select * from employees
 INSERT INTO departmnets(name)
 values ('it'), ('hr)
 ```
+отсутствует значение
